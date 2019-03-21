@@ -1,4 +1,4 @@
-Se han hecho pruebas con los siguientes Sistemas:
+Se han hecho pruebas con los siguientes sistemas:
 
 **DELL XPS 8700**
 * Intel Core i7-4790
