@@ -2,6 +2,6 @@ La instalación de OpenCL se ha hecho basandose en el siguiente [documento](http
 
 Hay que recordar enlazar con el comando
 
-`ln -s /usr/local/cuda-5.5/include/CL /usr/include`
+`sudo ln -s /opt/opencl-headers/include/CL/CL/cl.h /usr/include`
 
 Después de instalar se puede verificar usando el programa de [Hola Mundo](https://gist.github.com/ddemidov/2925717).
