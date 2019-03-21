@@ -1,4 +1,4 @@
-El Sistema LCD tiene su nombre por estar ubicado en el Laboratorio de Computo Distribuido (LCD).
+Aqui se describe el Sistema ubicado en el Laboratorio de Computo Distribuido (LCD).
 
 # Hardware
 DELL XPS 8700
