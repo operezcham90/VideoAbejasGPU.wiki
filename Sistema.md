@@ -1,8 +1,6 @@
 Se han hecho pruebas con los siguientes Sistemas:
 
-**Computadora LCD**
-
-DELL XPS 8700
+**DELL XPS 8700**
 * Intel Core i7-4790
   * 3.60GHz
   * 8 hilos
