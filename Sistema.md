@@ -11,4 +11,4 @@ Se han hecho pruebas con los siguientes Sistemas:
   * 1280 núcleos
   * 256 hilos coordinados
   * Controlador Curacao PRO
-* OpenCL 
+* [OpenCL](https://wiki.tiker.net/OpenCLHowTo) 
