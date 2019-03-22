@@ -1,4 +1,4 @@
-Description of the system ubicated in the LCD (Laboratorio de Computo Distribuido).
+Description of the environment ubicated in the LCD (Laboratorio de Computo Distribuido).
 
 # Hardware
 DELL XPS 8700
@@ -14,8 +14,8 @@ DELL XPS 8700
 
 # Software
 * OS: Ubuntu 14.04 LTS
-* GPU development: [OpenCL](https://wiki.tiker.net/OpenCLHowTo) 
+* GPU: [OpenCL](https://wiki.tiker.net/OpenCLHowTo) 
 
 ## Installation
-* First Install Ubuntu 14.04 LTS
+* Install Ubuntu 14.04 LTS
 * Download OpenCL headers
