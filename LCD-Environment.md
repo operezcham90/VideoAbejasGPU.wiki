@@ -22,7 +22,7 @@ The following may only apply for the specific hardware that is being used.
 ## OpenCL
 * https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf
 * https://askubuntu.com/questions/596916/cant-install-fglrx-core-help
-* https://ubuntuforums.org/showthread.php?t=1150319
+* https://ubuntuforums.org/showthread.php?t=1150319 + libcheese-gtk23 + libcheese7
 
 ### Dump
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
