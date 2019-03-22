@@ -26,6 +26,7 @@ DELL XPS 8700
 * Go to the folder `cd AMD-APP-SDK-v2.9.1-lnx64`
 * Run the installation and follow the instructions `sudo ./install.sh`
 * Download the [AMD Radeon R9 270 Linux x86_64 driver](https://www.amd.com/en/support) (do not download the Ubuntu driver)
+* Uncompress the downloaded file in the home folder
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
