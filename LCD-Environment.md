@@ -33,6 +33,7 @@ DELL XPS 8700
 * Run `sudo cp ./arch/x86_64/usr/lib64/* /opt/amd-opencl-icd-VERSION.MINOR/lib`
 * Create a file named `amd.icd` with the text `/opt/amd-opencl-icd-VERSION.MINOR/lib/libamdocl64.so`
 * Copy the file `sudo cp ~/amd.icd /etc/OpenCL/vendors/amd.icd`
+* Install `clinfo` using `apt-get install clinfo`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
