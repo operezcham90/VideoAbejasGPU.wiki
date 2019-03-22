@@ -20,6 +20,8 @@ DELL XPS 8700
 * Install Ubuntu 14.04 LTS
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 * Copy the `CL` folder to the home folder
+* Create the folder `sudo mkdir -p /opt/opencl-headers/include/CL`
+* Copy the files `sudo cp ~/CL/* /opt/opencl-headers/include/CL`
 * Link the files using `sudo ln -s ~/CL /usr/include` in the terminal
 * Download the [AMD APP SDK v2.9.1](https://github.com/ghostlander/AMD-APP-SDK/releases)
 * Uncompress the downloaded file in the home folder
