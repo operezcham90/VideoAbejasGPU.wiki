@@ -25,9 +25,9 @@ DELL XPS 8700
 * Uncompress the downloaded file in the home folder
 * Run the installation and follow the instructions
 
-`cd AMD-APP-SDK-v2.9.1-lnx64
+`cd AMD-APP-SDK-v2.9.1-lnx64`
 
-sudo ./install.sh`
+`sudo ./install.sh`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
