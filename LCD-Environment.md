@@ -20,6 +20,10 @@ The following may only apply for the specific hardware that is being used.
 * Install Ubuntu 14.04 LTS
 
 ## OpenCL
+* Install `fglrx` and dependencies using the command `sudo apt-get install fglrx fglrx-amdcccle fglrx-dev`
+* Reboot and access the BIOS using the `F12` key
+* In the BIOS, disable the Secure Boot option
+------
 * https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf
 * https://askubuntu.com/questions/596916/cant-install-fglrx-core-help
 * https://ubuntuforums.org/showthread.php?t=1150319 + libcheese-gtk23 + libcheese7
