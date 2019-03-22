@@ -30,7 +30,7 @@ DELL XPS 8700
 * Go to the folder `cd fglrx-15.302`
 * Run `bash ./amd-driver-installer-15.302-x86.x86_64.run --extract .`
 * Create the folder `sudo mkdir -p /opt/amd-opencl-icd-VERSION.MINOR/lib`
-* Run `cp ./arch/x86_64/usr/lib64/* /opt/amd-opencl-icd-VERSION.MINOR/lib`
+* Run `sudo cp ./arch/x86_64/usr/lib64/* /opt/amd-opencl-icd-VERSION.MINOR/lib`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
