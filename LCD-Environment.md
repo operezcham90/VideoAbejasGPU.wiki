@@ -12,15 +12,11 @@ DELL XPS 8700
   * Work group: 256
   * Driver: Curacao PRO
 
-# Software
-* OS: Ubuntu 14.04 LTS
-* GPU: OpenCL
-
-## Setup
-### Operating System
+# Setup
+## Operating System
 * Install Ubuntu 14.04 LTS
 * Upgrade to Ubuntu 16.04 LTS
-### OpenCL
+## OpenCL
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 * Copy the `CL` folder to the home folder
 * Create the folder `sudo mkdir -p /opt/opencl-headers/include/CL`
