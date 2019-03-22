@@ -16,13 +16,16 @@ DELL XPS 8700
 * OS: Ubuntu 14.04 LTS
 * GPU: OpenCL
 
-## Installation
+## Setup
 * Install Ubuntu 14.04 LTS
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 * Copy the `CL` folder to the home folder
 * Link the files using `sudo ln -s ~/CL /usr/include` in the terminal
 * Download the [AMD APP SDK v2.9.1](https://github.com/ghostlander/AMD-APP-SDK/releases)
 * Uncompress the downloaded file in the home folder
+* Run the installation and follow the instructions
+`cd AMD-APP-SDK-v2.9.1-lnx64
+sudo ./install.sh`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
