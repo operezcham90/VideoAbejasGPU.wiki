@@ -34,6 +34,7 @@ DELL XPS 8700
 * Create a file named `amd.icd` with the text `/opt/amd-opencl-icd-VERSION.MINOR/lib/libamdocl64.so`
 * Copy the file `sudo cp ~/amd.icd /etc/OpenCL/vendors/amd.icd`
 * Install `clinfo` using `sudo apt-get install clinfo`
+* Run `clinfo` to see the GPU details
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
