@@ -35,7 +35,7 @@ The following may only apply for the specific hardware that is being used.
 * [Install fglrx Dependencies](https://askubuntu.com/questions/596916/cant-install-fglrx-core-help)
 
 ## OpenCL
-* Download the OpenCL headers
+* Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 
 ### Dump
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
