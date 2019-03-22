@@ -16,7 +16,7 @@ DELL XPS 8700
 The following may only apply for the specific hardware that is being used.
 
 ## Operating System
-* Install Ubuntu 14.04 LTS for 64 bit
+* Install Ubuntu 14.04 LTS for 64 bit processors
 
 ## AMD GPU Driver
 * Install `fglrx` and dependencies
