@@ -30,9 +30,9 @@ The following may only apply for the specific hardware that is being used.
   * Check the output, the device `AMD Radeon (TM) R9 200 Series` should be detected
 
 **References**
-* https://askubuntu.com/questions/762254/why-do-i-get-required-key-not-available-when-install-3rd-party-kernel-modules
-* https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf
-* https://askubuntu.com/questions/596916/cant-install-fglrx-core-help
+* [Secure Boot Problem](https://askubuntu.com/questions/762254/why-do-i-get-required-key-not-available-when-install-3rd-party-kernel-modules)
+* [AMD Driver Installer Notes](https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf)
+* [Install fglrx Dependencies](https://askubuntu.com/questions/596916/cant-install-fglrx-core-help)
 
 ## OpenCL
 * Download the OpenCL headers
