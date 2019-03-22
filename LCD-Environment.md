@@ -24,7 +24,9 @@ DELL XPS 8700
 * Download the [AMD APP SDK v2.9.1](https://github.com/ghostlander/AMD-APP-SDK/releases)
 * Uncompress the downloaded file in the home folder
 * Run the installation and follow the instructions
+
 `cd AMD-APP-SDK-v2.9.1-lnx64
+
 sudo ./install.sh`
 
 
