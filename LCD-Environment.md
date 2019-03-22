@@ -19,7 +19,7 @@ DELL XPS 8700
 ## Installation
 * Install Ubuntu 14.04 LTS
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
-* Copy the `/CL` folder to the home folder
+* Copy the `CL` folder to the home folder
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
