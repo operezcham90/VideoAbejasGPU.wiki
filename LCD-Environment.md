@@ -32,6 +32,7 @@ DELL XPS 8700
 * Create the folder `sudo mkdir -p /opt/amd-opencl-icd-VERSION.MINOR/lib`
 * Run `sudo cp ./arch/x86_64/usr/lib64/* /opt/amd-opencl-icd-VERSION.MINOR/lib`
 * Create a file named `amd.icd` with the text `/opt/amd-opencl-icd-VERSION.MINOR/lib/libamdocl64.so`
+* Copy the file `sudo cp ~/amd.icd /etc/OpenCL/vendors/amd.icd`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
