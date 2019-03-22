@@ -14,11 +14,11 @@ DELL XPS 8700
 
 # Software
 * OS: Ubuntu 14.04 LTS
-* GPU: [OpenCL](https://wiki.tiker.net/OpenCLHowTo) 
+* GPU: OpenCL
 
 ## Installation
 * Install Ubuntu 14.04 LTS
-* Download OpenCL headers
+* Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
