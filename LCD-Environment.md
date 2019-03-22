@@ -20,7 +20,9 @@ The following may only apply for the specific hardware that is being used.
 * Install Ubuntu 14.04 LTS
 
 ## OpenCL
-* Install `fglrx` and dependencies using the command `sudo apt-get install fglrx fglrx-amdcccle fglrx-dev`
+* Install `fglrx` and dependencies
+  * Run the command `sudo apt-get update`
+  * Run the command `sudo apt-get install fglrx fglrx-amdcccle fglrx-dev`
 * Reboot and access the BIOS using the `F12` key
 * In the BIOS, disable the Secure Boot option
 ------
