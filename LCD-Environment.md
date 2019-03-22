@@ -17,7 +17,10 @@ DELL XPS 8700
 * GPU: OpenCL
 
 ## Setup
+### Operating System
 * Install Ubuntu 14.04 LTS
+* Upgrade to Ubuntu 16.04 LTS
+### OpenCL
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 * Copy the `CL` folder to the home folder
 * Create the folder `sudo mkdir -p /opt/opencl-headers/include/CL`
