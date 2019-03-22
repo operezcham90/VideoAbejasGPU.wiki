@@ -20,7 +20,7 @@ The following may only apply for the specific hardware that is being used.
 * Install Ubuntu 14.04 LTS
 
 ## OpenCL
-* Download and Install the driver [AMD Radeon Software Crimson Edition 15.12 Proprietary Ubuntu 14.04 x86_64 Video Driver for Graphics Accelerators](https://www.amd.com/es/support/graphics/amd-radeon-r9-series/amd-radeon-r9-200-series/amd-radeon-r9-270)
+* https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf
 
 ### Dump
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
