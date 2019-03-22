@@ -13,6 +13,9 @@ DELL XPS 8700
   * Driver: Curacao PRO
 
 # Setup
+
+The following may only apply for the specific hardware that is being used.
+
 ## Operating System
 * Install Ubuntu 14.04 LTS
 
