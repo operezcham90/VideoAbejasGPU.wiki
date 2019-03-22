@@ -10,17 +10,16 @@ DELL XPS 8700
 * GPU: AMD Radeon R9 270
   * Cores: 1280
   * Work group: 256
-  * Driver: Curacao PRO
 
 # Setup
 
 The following may only apply for the specific hardware that is being used.
 
 ## Operating System
-* Install Ubuntu 14.04 LTS
+* Install Ubuntu 14.04 LTS for 64 bit
 
-## OpenCL
-* Install `fglrx` and dependencies (this is the AMD GPU driver)
+## AMD GPU Driver
+* Install `fglrx` and dependencies
   * Run the command `sudo apt-get update`
   * Run the command `sudo apt-get install fglrx fglrx-amdcccle fglrx-dev`
 * Reboot and access the BIOS using the `F12` key
@@ -29,6 +28,10 @@ The following may only apply for the specific hardware that is being used.
   * Run the command `sudo apt-get install clinfo`
   * Run the command `clinfo`
   * Check the output, the device `AMD Radeon (TM) R9 200 Series` should be detected
+
+## OpenCL
+* Download the OpenCL headers
+
 ------
 * https://drivers.amd.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf
 * https://askubuntu.com/questions/596916/cant-install-fglrx-core-help
