@@ -28,6 +28,7 @@ DELL XPS 8700
 * Download the [AMD Radeon R9 270 Linux x86_64 driver](https://www.amd.com/en/support) (do not download the Ubuntu driver)
 * Uncompress the downloaded file in the home folder
 * Go to the folder `cd fglrx-15.302`
+* Run `bash ./amd-driver-installer-15.302-x86.x86_64.run --extract .`
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
