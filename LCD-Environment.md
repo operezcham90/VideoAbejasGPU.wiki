@@ -23,7 +23,9 @@ DELL XPS 8700
 * Link the files using `sudo ln -s ~/CL /usr/include` in the terminal
 * Download the [AMD APP SDK v2.9.1](https://github.com/ghostlander/AMD-APP-SDK/releases)
 * Uncompress the downloaded file in the home folder
-* Run the installation and follow the instructions `cd AMD-APP-SDK-v2.9.1-lnx64`, `sudo ./install.sh`
+* Go to the folder `cd AMD-APP-SDK-v2.9.1-lnx64`
+* Run the installation and follow the instructions `sudo ./install.sh`
+
 
 
 La instalación de OpenCL se ha hecho basandose en el siguiente [documento](https://wiki.tiker.net/OpenCLHowTo).
