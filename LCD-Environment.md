@@ -50,14 +50,13 @@ The following may only apply for the specific hardware that is being used.
 * [OpenCL Installation](https://wiki.tiker.net/OpenCLHowTo)
 
 ## OpenCV
-* Download OpenCV version 2.4
 * Install prerequisites
   * Run command `sudo apt-get install cmake`
   * Run command `sudo apt install g++`
   * Run command `sudo apt-get install libav-tools`
+* Download [OpenCV version 2.4](https://github.com/opencv/opencv/tree/2.4)
 
 **References**
-* https://github.com/opencv/opencv/tree/2.4
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
 * https://www.learnopencv.com/how-to-compile-opencv-sample-code/
 * https://stackoverflow.com/questions/12335848/opencv-program-compile-error-libopencv-core-so-2-4-cannot-open-shared-object-f
