@@ -51,6 +51,7 @@ The following may only apply for the specific hardware that is being used.
 
 ## OpenCV
 * Download OpenCV version 2.4
+* Run command `sudo apt-get install cmake`
 
 **References**
 * https://github.com/opencv/opencv/tree/2.4
