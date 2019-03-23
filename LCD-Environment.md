@@ -58,3 +58,4 @@ The following may only apply for the specific hardware that is being used.
 * https://github.com/opencv/opencv/tree/2.4
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
 * https://www.learnopencv.com/how-to-compile-opencv-sample-code/
+* https://stackoverflow.com/questions/12335848/opencv-program-compile-error-libopencv-core-so-2-4-cannot-open-shared-object-f
