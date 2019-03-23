@@ -36,6 +36,12 @@ The following may only apply for the specific hardware that is being used.
 
 ## OpenCL
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
+* Copy the `CL` folder to the home folder
+* Make the headers available to the compiler
+  * Run the command `sudo mkdir -p /opt/opencl-headers/include/CL`
+  * Run the command `sudo cp ~/CL/* /opt/opencl-headers/include/CL`
+  * Run the command `sudo ln -s ~/CL /usr/include`
+  * You may delete the `CL` folder that is in the home folder 
 
 ### Dump
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
