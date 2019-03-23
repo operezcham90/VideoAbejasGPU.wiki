@@ -41,7 +41,9 @@ The following may only apply for the specific hardware that is being used.
   * Run the command `sudo mkdir -p /opt/opencl-headers/include/CL`
   * Run the command `sudo cp ~/CL/* /opt/opencl-headers/include/CL`
   * Run the command `sudo ln -s ~/CL /usr/include`
-  * You may delete the `CL` folder that is in the home folder 
+* Test if OpenCL works correctly
+  * Download an [example](https://github.com/smistad/OpenCL-Getting-Started/)
+  * Compile and run the example
 
 ### Dump
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
