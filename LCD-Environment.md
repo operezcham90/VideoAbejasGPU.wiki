@@ -62,6 +62,7 @@ The following may only apply for the specific hardware that is being used.
   * Run command `cd build`
   * Run command `cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..`
   * Run command `make`
+  * Run command `sudo make install`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
