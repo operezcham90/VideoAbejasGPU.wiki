@@ -58,6 +58,8 @@ The following may only apply for the specific hardware that is being used.
 * Copy the `opencv-2.4` folder to the home folder
 * Build OpenCV
   * Run command `cd opencv-2.4`
+  * Run command `mkdir build`
+  * Run command `cd build`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
