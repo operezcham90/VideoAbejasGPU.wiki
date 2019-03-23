@@ -47,4 +47,4 @@ The following may only apply for the specific hardware that is being used.
 
 **References**
 * [Headers problem](https://stackoverflow.com/questions/21301905/compiling-an-opencl-program-using-a-cl-cl-h-file)
-* [Installation of OpenCL](https://wiki.tiker.net/OpenCLHowTo)
+* [OpenCL Installation](https://wiki.tiker.net/OpenCLHowTo)
