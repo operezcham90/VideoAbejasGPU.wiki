@@ -55,6 +55,9 @@ The following may only apply for the specific hardware that is being used.
   * Run command `sudo apt install g++`
   * Run command `sudo apt-get install libav-tools`
 * Download [OpenCV version 2.4](https://github.com/opencv/opencv/tree/2.4)
+* Copy the `opencv-2.4` folder to the home folder
+* Build OpenCV
+  * Run command `cd opencv-2.4`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
