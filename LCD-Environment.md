@@ -50,3 +50,8 @@ The following may only apply for the specific hardware that is being used.
 * [OpenCL Installation](https://wiki.tiker.net/OpenCLHowTo)
 
 ## OpenCV
+* Download OpenCV version 2.4
+
+**References**
+* https://github.com/opencv/opencv/tree/2.4
+* https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
