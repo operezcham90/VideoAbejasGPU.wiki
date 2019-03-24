@@ -65,6 +65,7 @@ The following may only apply for the specific hardware that is being used.
   * Run command `sudo make install`
 * Configure
   * Run command `sudo find / -name "libopencv_core.so.2.4*"`
+  * Run command `sudo gedit /etc/ld.so.conf.d/opencv.conf`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
