@@ -71,3 +71,4 @@ The following may only apply for the specific hardware that is being used.
 
 ## ALOV 300++ Dataset
 * Download the [dataset](http://alov300pp.joomlafree.it/)
+* Copy the folders to the home folder
