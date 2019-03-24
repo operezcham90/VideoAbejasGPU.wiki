@@ -66,6 +66,7 @@ The following may only apply for the specific hardware that is being used.
 * Configure
   * Run command `sudo find / -name "libopencv_core.so.2.4*"`
   * Run command `sudo gedit /etc/ld.so.conf.d/opencv.conf`
+  * Write the path to the libraries in the file. Possibly `/home/lcd/opencv-2.4/build/lib/`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
@@ -75,4 +76,3 @@ The following may only apply for the specific hardware that is being used.
 ## ALOV 300++ Dataset
 * Download the [dataset](http://alov300pp.joomlafree.it/)
 * Copy the folders to the home folder
-* Write the path to the libraries in the file. Possibly `/home/lcd/opencv-2.4/build/lib/`
