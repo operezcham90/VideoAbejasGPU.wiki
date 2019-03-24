@@ -70,9 +70,9 @@ The following may only apply for the specific hardware that is being used.
   * Run command `sudo ldconfig -v`
 
 **References**
-* https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
-* https://www.learnopencv.com/how-to-compile-opencv-sample-code/
-* https://stackoverflow.com/questions/12335848/opencv-program-compile-error-libopencv-core-so-2-4-cannot-open-shared-object-f
+* [OpenCV Linux Intall](https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html)
+* [Compile OpenCV Code](https://www.learnopencv.com/how-to-compile-opencv-sample-code/)
+* [libopencv Problem](https://stackoverflow.com/questions/12335848/opencv-program-compile-error-libopencv-core-so-2-4-cannot-open-shared-object-f)
 
 ## ALOV 300++ Dataset
 * Download the [dataset](http://alov300pp.joomlafree.it/)
