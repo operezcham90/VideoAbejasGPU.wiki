@@ -56,13 +56,15 @@ The following may only apply for the specific hardware that is being used.
   * Run command `sudo apt-get install libav-tools`
 * Download [OpenCV version 2.4](https://github.com/opencv/opencv/tree/2.4)
 * Copy the `opencv-2.4` folder to the home folder
-* Build OpenCV
+* Build and install OpenCV
   * Run command `cd opencv-2.4`
   * Run command `mkdir build`
   * Run command `cd build`
   * Run command `cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..`
   * Run command `make`
   * Run command `sudo make install`
+* Configure
+  * Run command `sudo find / -name "libopencv_core.so.2.4*"`
 
 **References**
 * https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
