@@ -1,5 +1,10 @@
 # Hardware
-* NVIDIA GeForce GTX 680
-
-# NVIDIA GPU Driver
-Install the toolkit https://devtalk.nvidia.com/default/topic/975944/ubuntu-16-10-cuda-toolkit-install-with-opencl/
+DELL XPS 8700
+* CPU: Intel Core i7-4790
+  * Clock: 3.60GHz
+  * Threads: 8
+  * Cores: 4
+  * Instructions: 64 bit
+* GPU: AMD Radeon R9 270
+  * Cores: 1280
+  * Work group: 256
