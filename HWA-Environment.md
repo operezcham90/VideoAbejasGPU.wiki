@@ -36,6 +36,8 @@ The following may only apply for the specific hardware that is being used.
   * Say yes to all the steps, including the option to disable Nouveau.
   * The installer will fail because of Nouveau, reboot.
 * Kill X-Server and Run the installer again.
+  * Use command `sudo -i` to run the installer as root user.
+  * Say yes to all the steps, including the option to modify the X.conf file.
 * Install `clinfo` to verify the driver installation.
   * Run the command `sudo apt-get install clinfo`.
   * Run the command `clinfo`.
