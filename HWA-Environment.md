@@ -33,7 +33,9 @@ The following may only apply for the specific hardware that is being used.
   * Log in.
   * Run command `sudo service lightdm stop`.
 * Run the installer using command `sudo ./nvidia.run`
-  * Say yes to 
+  * Say yes to all the steps, including the option to disable Nouveau
+  * The installer will fail because of Nouveau, reboot
+  * Run the installer again
 
 **References**
 
