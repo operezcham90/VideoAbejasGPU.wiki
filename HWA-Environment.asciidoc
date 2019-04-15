@@ -1,5 +1,5 @@
 # Hardware
-NVIDIA GeForce GTX 680
+* NVIDIA GeForce GTX 680
 
 # NVIDIA GPU Driver
 Install the toolkit https://devtalk.nvidia.com/default/topic/975944/ubuntu-16-10-cuda-toolkit-install-with-opencl/
