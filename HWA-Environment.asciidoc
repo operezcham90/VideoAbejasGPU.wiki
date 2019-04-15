@@ -1,3 +1,5 @@
 https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux
 
 https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/418.56/NVIDIA-Linux-x86_64-418.56.run&lang=us&type=TITAN
+
+https://askubuntu.com/questions/18747/how-do-i-install-run-files
