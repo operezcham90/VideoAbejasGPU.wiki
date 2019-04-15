@@ -10,6 +10,7 @@ DELL XPS 8700
 * GPU: AMD Radeon R9 270
   * Cores: 1280
   * Work group: 256
+  * Clock: 900MHz
 
 # Setup
 
