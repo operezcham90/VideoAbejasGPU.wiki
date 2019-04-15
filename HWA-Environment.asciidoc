@@ -3,7 +3,6 @@
 The Model of the PC is unknown
 
 * CPU: AMD FX-6100
-
   * Clock: 3.3GHz
   * Threads: 6
   * Cores: 6
@@ -18,9 +17,11 @@ The Model of the PC is unknown
 The following may only apply for the specific hardware that is being used.
 
 ## Operating System
+
 * Install Ubuntu 14.04 LTS for 64 bit processors
 
 ## NVIDIA GPU Driver
+
 * Download the [driver](https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/418.56/NVIDIA-Linux-x86_64-418.56.run&lang=us&type=TITAN).
 * Copy the driver to the home folder.
 * Rename the driver file to `nvidia.run`.
@@ -33,11 +34,13 @@ The following may only apply for the specific hardware that is being used.
   * Say yes to 
 
 **References**
+
 * [Installing NVIDIA Drivers in Ubuntu](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
 * [Install .run files](https://askubuntu.com/questions/18747/how-do-i-install-run-files)
 * [Kill X-Server](https://askubuntu.com/questions/320666/how-do-i-kill-the-x-server)
 
 ## OpenCL
+
 * Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
 * Copy the `CL` folder to the home folder
 * Make the headers available to the compiler
@@ -49,10 +52,12 @@ The following may only apply for the specific hardware that is being used.
   * Compile and run the example
 
 **References**
+
 * [Headers problem](https://stackoverflow.com/questions/21301905/compiling-an-opencl-program-using-a-cl-cl-h-file)
 * [OpenCL Installation](https://wiki.tiker.net/OpenCLHowTo)
 
 ## OpenCV
+
 * Install prerequisites
   * Run command `sudo apt-get install cmake`
   * Run command `sudo apt install g++`
