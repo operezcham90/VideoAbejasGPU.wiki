@@ -1,4 +1,4 @@
-Description of the environment located in the LCD (Laboratorio de Computo Distribuido).
+Description of the LCD environment.
 
 # Hardware
 DELL XPS 8700
