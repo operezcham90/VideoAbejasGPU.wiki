@@ -32,10 +32,14 @@ The following may only apply for the specific hardware that is being used.
   * Use `Ctrl` + `Alt` + `F1` to enter console mode.
   * Log in.
   * Run command `sudo service lightdm stop`.
-* Run the installer using command `sudo ./nvidia.run`
-  * Say yes to all the steps, including the option to disable Nouveau
-  * The installer will fail because of Nouveau, reboot
-  * Run the installer again
+* Run the installer using command `sudo ./nvidia.run`.
+  * Say yes to all the steps, including the option to disable Nouveau.
+  * The installer will fail because of Nouveau, reboot.
+* Kill X-Server and Run the installer again.
+* Install `clinfo` to verify the driver installation.
+  * Run the command `sudo apt-get install clinfo`.
+  * Run the command `clinfo`.
+  * Check the output, the device `AMD Radeon (TM) R9 200 Series` should be detected.
 
 **References**
 
