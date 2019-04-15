@@ -1,5 +1,7 @@
 # Hardware
+
 The Model of the PC is unknown
+
 * CPU: AMD FX-6100
   * Clock: 3.3GHz
   * Threads: 6
