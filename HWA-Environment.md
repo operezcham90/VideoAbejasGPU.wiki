@@ -41,7 +41,7 @@ The following may only apply for the specific hardware that is being used.
 * Install `clinfo` to verify the driver installation.
   * Run the command `sudo apt-get install clinfo`.
   * Run the command `clinfo`.
-  * Check the output, the device `AMD Radeon (TM) R9 200 Series` should be detected.
+  * Check the output, the device `GeForce GTX 680` should be detected.
 
 **References**
 
