@@ -36,52 +36,5 @@ The following may only apply for the specific hardware that is being used.
 **References**
 
 * [Installing NVIDIA Drivers in Ubuntu](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
-* [Install .run files](https://askubuntu.com/questions/18747/how-do-i-install-run-files)
+* [Install run files](https://askubuntu.com/questions/18747/how-do-i-install-run-files)
 * [Kill X-Server](https://askubuntu.com/questions/320666/how-do-i-kill-the-x-server)
-
-## OpenCL
-
-* Download [OpenCL headers](https://github.com/KhronosGroup/OpenCL-Headers)
-* Copy the `CL` folder to the home folder
-* Make the headers available to the compiler
-  * Run the command `sudo mkdir -p /opt/opencl-headers/include/CL`
-  * Run the command `sudo cp ~/CL/* /opt/opencl-headers/include/CL`
-  * Run the command `sudo ln -s ~/CL /usr/include`
-* Test if OpenCL works correctly
-  * Download an [example](https://github.com/smistad/OpenCL-Getting-Started/)
-  * Compile and run the example
-
-**References**
-
-* [Headers problem](https://stackoverflow.com/questions/21301905/compiling-an-opencl-program-using-a-cl-cl-h-file)
-* [OpenCL Installation](https://wiki.tiker.net/OpenCLHowTo)
-
-## OpenCV
-
-* Install prerequisites
-  * Run command `sudo apt-get install cmake`
-  * Run command `sudo apt install g++`
-  * Run command `sudo apt-get install libav-tools`
-* Download [OpenCV version 2.4](https://github.com/opencv/opencv/tree/2.4)
-* Copy the `opencv-2.4` folder to the home folder
-* Build and install OpenCV
-  * Run command `cd opencv-2.4`
-  * Run command `mkdir build`
-  * Run command `cd build`
-  * Run command `cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..`
-  * Run command `make`
-  * Run command `sudo make install`
-* Configure
-  * Run command `sudo find / -name "libopencv_core.so.2.4*"`
-  * Run command `sudo gedit /etc/ld.so.conf.d/opencv.conf`
-  * Write the path to the libraries in the file. Possibly `/home/lcd/opencv-2.4/build/lib/`
-  * Run command `sudo ldconfig -v`
-
-**References**
-* [OpenCV Linux Intall](https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html)
-* [Compile OpenCV Code](https://www.learnopencv.com/how-to-compile-opencv-sample-code/)
-* [libopencv Problem](https://stackoverflow.com/questions/12335848/opencv-program-compile-error-libopencv-core-so-2-4-cannot-open-shared-object-f)
-
-## ALOV 300++ Dataset
-* Download the [dataset](http://alov300pp.joomlafree.it/)
-* Copy the folders to the home folder
