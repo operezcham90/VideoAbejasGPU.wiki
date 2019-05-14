@@ -48,3 +48,8 @@ The following may only apply for the specific hardware that is being used.
 * [Installing NVIDIA Drivers in Ubuntu](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
 * [Install run files](https://askubuntu.com/questions/18747/how-do-i-install-run-files)
 * [Kill X-Server](https://askubuntu.com/questions/320666/how-do-i-kill-the-x-server)
+
+
+## Other Steps
+
+See the Setup of the [LCD Environment](https://github.com/operezcham90/VideoAbejasGPU/wiki/LCD-Environment)
